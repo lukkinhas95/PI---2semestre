@@ -23,14 +23,14 @@ Um aplicativo desktop moderno desenvolvido para auxiliar na organização de pro
 ### 1. Pré-requisitos
 Certifique-se de ter o Python 3.x e um servidor MySQL rodando na sua máquina. Você precisará instalar as dependências do projeto via terminal:
 
-```bash
+
 pip install customtkinter mysql-connector-python
 
-1. Configuração do Banco de Dados
+2. Configuração do Banco de Dados
 
 No arquivo Python principal, localize o dicionário DB_CONFIG e insira as credenciais de acesso do seu servidor MySQL (host, usuário e senha). O script possui uma função que criará o banco de dados sistema_tarefas e a tabela necessária automaticamente na primeira execução.
 
-2. Configuração de E-mail (Notificações)
+3. Configuração de E-mail (Notificações)
 
 Para que os alertas funcionem, localize a sessão de configurações de e-mail no código e insira seu e-mail remetente e a Senha de App (recomendado para o Gmail):
 Python
@@ -38,7 +38,7 @@ Python
 EMAIL_REMETENTE = "seu_email@gmail.com"
 SENHA_REMETENTE = "sua_senha_de_app_aqui"
 
-3. Executando a Aplicação
+4. Executando a Aplicação
 Bash
 
 python nome_do_seu_arquivo.py
